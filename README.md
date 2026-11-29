@@ -266,6 +266,83 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
+<!-- ──────────────── Qanoony Online ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/eg/app/qanoony-online-%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A-%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86/id6752333974"><img src="assets/images/qanoony-online.png" height="80" alt="Qanoony Online app icon" /></a>
+</p>
+
+<h3 align="center">Qanoony Online</h3>
+
+<p align="center">
+  On-demand legal consultation platform connecting clients with verified lawyers and legal advisors.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Technoraft Apps</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LegalTech-374151?style=flat-square" alt="LegalTech" />
+  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
+</p>
+
+**The challenge:** Making legal consultations accessible remotely with secure document sharing, live video calls, and dual-role workflows.
+
+**What I did:** Built the cross-platform mobile app for clients and consultants with booking, video sessions, and wallet payments.
+
+- ⚖️ **Consultant booking:** browse legal specializations, compare advisor profiles, and schedule appointments in your timezone.
+- 🎥 **Live video consultations:** join secure remote video sessions and review your full consultation history.
+- 💬 **Chat & file sharing:** exchange voice messages, PDFs, and Word documents directly with your advisor.
+- 💳 **Wallet & advisor tools:** pay via wallet or coupons, while consultants manage availability, pricing, and profits.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.qanoony.online"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/eg/app/qanoony-online-%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A-%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86/id6752333974"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center">
+  <a href="https://qanoony.online/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@QanoonyOnline"><img src="https://img.icons8.com/fluency/96/youtube-play.png" width="30" height="30" alt="YouTube" /></a>&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@qanoony.online?_t=ZS-90rxIOTy2bP&_r=1"><img src="https://img.icons8.com/fluency/96/tiktok.png" width="30" height="30" alt="TikTok" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/qanoony-online/home/"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="30" height="30" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/qanoony.online/"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="30" height="30" alt="Instagram" /></a>&nbsp;&nbsp;
+  <a href="https://www.facebook.com/qanoony.online"><img src="https://img.icons8.com/fluency/96/facebook-new.png" width="30" height="30" alt="Facebook" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── الحوت للاستشارات القانونية ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/eg/app/%D8%A7%D9%84%D8%AD%D9%88%D8%AA-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9/id6751955678"><img src="assets/images/alhoot.png" width="96" height="96" alt="الحوت للاستشارات القانونية app icon" /></a>
+</p>
+
+<h3 align="center">الحوت للاستشارات القانونية</h3>
+
+<p align="center">
+  Full-service legal consultation and case-tracking app for law firm clients and attorneys.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Technoraft Apps</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LegalTech-374151?style=flat-square" alt="LegalTech" />
+  <img src="https://img.shields.io/badge/UAE-374151?style=flat-square" alt="UAE" />
+</p>
+
+**The challenge:** Unifying client case tracking, legal consultations, and an internal lawyer portal in one bilingual app.
+
+**What I did:** Built the cross-platform app with multi-region branding, case tracking, real-time chat, and document viewing.
+
+- ⚖️ **Case & session tracking:** follow active legal cases, court session updates, and consultation schedules.
+- 🏛️ **Lawyer & employee portal:** manage legal agendas, case records, administrative tasks, and client meetings.
+- 💬 **Real-time chat & AI assistant:** exchange voice messages, PDFs, and Word documents with instant notifications.
+- 📚 **Legal library & appointments:** book consultations and browse court judgments, articles, and legal videos.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.technoraft.alhoot.uae&hl=en_US"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/eg/app/%D8%A7%D9%84%D8%AD%D9%88%D8%AA-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9/id6751955678"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
 ## Contact
 
 **Looking to build a reliable mobile product or improve an existing app?** Feel free to reach out.
