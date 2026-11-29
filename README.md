@@ -1,38 +1,213 @@
-### Hi 👋, I'm Mahmoud
+<h1 align="center">Mahmoud Hamdy</h1>
 
-<!--
-**mahmoudhamdyae/mahmoudhamdyae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Mobile Software Engineer</b><br />
+  Flutter • Android (Kotlin/Java) • KMP • iOS (Swift)
+</p>
 
-Here are some ideas to get you started:
+📱 **3+ YOE building production mobile apps** in Flutter, delivering scalable, high-performance cross-platform experiences across diverse domains.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-A 3+ YOE Mobile Software Engineer specializing in Flutter development, with hands-on experience building and delivering multiple production-ready mobile applications across different domains.
+🧩 **Cross-platform & native depth.** Strong foundation in Flutter alongside native Android (Java/Kotlin), Kotlin Multiplatform (KMP), and iOS (Swift).
 
-My primary focus is Flutter, with a strong background in Android (Java/Kotlin), Kotlin Multiplatform (KMP), and iOS (Swift), giving me a solid understanding of the mobile ecosystem and enabling me to build scalable, high-performance cross-platform applications.
+🏛️ **Clean engineering & product focus.** Grounded in Data Structures, Algorithms, SOLID, OOP, and Design Patterns — contributing from UI/UX collaboration to clean, maintainable implementation.
 
-I have strong foundations in Data Structures, Algorithms, SOLID, OOP, and Design Patterns, allowing me to write clean, maintainable, and scalable code.
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmoudhamdyae"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://wa.me/+201094826679"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="40" height="40" alt="WhatsApp" /></a>&nbsp;&nbsp;
+  <a href="mailto:mahmoudhamdyae@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/mahmoudhamdyae"><img src="https://img.icons8.com/fluency/96/github.png" width="40" height="40" alt="GitHub" /></a>&nbsp;&nbsp;
+  <a href="https://drive.google.com/file/d/1UK6h9sh4s6BTKcJgtSD6U4feiirlXR1G/view?usp=sharing"><img src="https://img.icons8.com/fluency/96/resume.png" width="40" height="40" alt="Resume" /></a>
+</p>
 
-I can help companies build reliable mobile products, improve existing applications, solve technical challenges, and contribute across the product development process from UI/UX to implementation.
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-GitHub: github.com/mahmoudhamdyae
-Behance: behance.net/mahmoudhamdyae
-Resume: https://drive.google.com/file/d/1UK6h9sh4s6BTKcJgtSD6U4feiirlXR1G/view?usp=sharing
+## Tech stack
 
-Feel free to reach out.
-📧 mahmoudhamdyae@gmail.com
-📱 +20 109 482 6679
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,swift,androidstudio,apple,firebase,supabase,graphql,git,figma,postman,vscode&perline=7" alt="Flutter, Dart, Kotlin, Java, Swift, Android Studio, Apple, Firebase, Supabase, GraphQL, Git, Figma, Postman, VS Code" />
+</p>
 
-[Connect with me](https://www.linkedin.com/in/mahmoudhamdyae)
+**Mobile:** Flutter · Dart · Kotlin · Java · Kotlin Multiplatform (KMP) · Swift · Android · iOS · Material Design · Human Interface Guidelines
 
-[My Resume](https://drive.google.com/file/d/1ApS_7fCUqBUKrDUFPiBrITPFgvYX3SK4/view?usp=drive_link)
+**Architecture & Foundations:** Clean Architecture · MVVM · Bloc · Cubit · Riverpod · Provider · OOP · SOLID Principles · Design Patterns · Data Structures & Algorithms
 
-Do not hesitate to contact me. 
-mahmoudhamdyae@gmail.com
+**Data & APIs:** RESTful APIs · GraphQL · Firebase · Supabase · SQLite · Drift · Hive · Shared Preferences
+
+**Integrations:** Google Maps · Payment Gateways · Push Notifications · Authentication & Authorization · Deep Linking
+
+**Tools:** Git & GitHub · Postman · Figma · Android Studio · Xcode · VS Code
+
+**Publishing:** App Store · Google Play · AppGallery
+
+**Soft skills:** Problem Solving · UI/UX Collaboration · Teamwork · Communication · Time Management
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+## Projects
+
+<!-- ──────────────── Smart Student ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/kw/app/smart-student/id6478601684"><img src="assets/images/smart-student.png" width="96" height="96" alt="Smart Student app icon" /></a>
+</p>
+
+<h3 align="center">Smart Student</h3>
+
+<p align="center">
+  Bilingual EdTech platform for students, teachers and parents in Kuwait
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/EdTech-374151?style=flat-square" alt="EdTech" />
+  <img src="https://img.shields.io/badge/Kuwait-374151?style=flat-square" alt="Kuwait" />
+</p>
+
+- 🎥 **Live classes:** interactive video classrooms, teacher schedules and lesson booking.
+- 📚 **Courses and materials:** video lessons, PDFs, voice comments and reviews by grade.
+- 🧠 **Quizzes and flashcards:** practice modes, question banks and progress tracking.
+- 👨‍👩‍👧 **Three roles in one app:** separate journeys for students, teachers and parents, plus cart and wallet.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.smart.smartstudent"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/kw/app/smart-student/id6478601684"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.smartstudent.live/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/httpswww.smartstudent.livear/"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="30" height="30" alt="Instagram" /></a>&nbsp;&nbsp;
+  <a href="https://www.threads.com/@httpswww.smartstudent.livear?xmt=AQG0FATA_iBIEuWx0rOIb0_TQ3qTUdhk5G0LPplcv1UrkV0"><img src="https://img.icons8.com/ios-filled/96/737373/threads.png" width="30" height="30" alt="Threads" /></a>&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@smartstudentlive1"><img src="https://img.icons8.com/fluency/96/tiktok.png" width="30" height="30" alt="TikTok" /></a>&nbsp;&nbsp;
+  <a href="https://t.me/smartstudent20"><img src="https://img.icons8.com/fluency/96/telegram-app.png" width="30" height="30" alt="Telegram" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Bekam2Day ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/%D8%A8%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87-%D8%A7%D9%83%D8%A8%D8%B1-%D8%B3%D9%88%D9%82-%D8%AA%D9%83%D9%8A%D9%8A%D9%81/id6738728663"><img src="assets/images/bekam2day.png" height="80" alt="Bekam2Day logo" /></a>
+</p>
+
+<h3 align="center">Bekam2Day</h3>
+
+<p align="center">
+  Egypt's air conditioning marketplace for comparing distributor prices, buying units, and hiring technicians.<br />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/E--commerce-374151?style=flat-square" alt="E-commerce" />
+  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
+  <img src="https://img.shields.io/badge/100K_downloads-1F883D?style=flat-square" alt="100K downloads" />
+</p>
+
+**The challenge:** Unify fragmented AC distributor pricing, used-unit listings, and technician hiring into one bilingual mobile marketplace.
+
+**What I did:** Built the cross-platform mobile app end-to-end with multi-seller checkout, a room-sizing calculator, and dual Arabic/English support.
+
+- ❄️ **Price comparison & checkout:** Compare official and distributor AC prices across sellers with online and cash-on-delivery payments.
+- 📐 **Smart AC calculator:** Calculate the right cooling capacity from room dimensions, floor level, and sun orientation.
+- 🔄 **Used AC marketplace:** List and browse pre-owned air conditioners with condition details, photos, and direct seller contact.
+- 💼 **HVAC jobs & commercial offers:** Browse industry job openings, build a bilingual CV, and explore commercial AC deals.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.da3em.bekam"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%A8%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87-%D8%A7%D9%83%D8%A8%D8%B1-%D8%B3%D9%88%D9%82-%D8%AA%D9%83%D9%8A%D9%8A%D9%81/id6738728663"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center">
+  <a href="https://bekam2day.com"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>&nbsp;&nbsp;
+  <a href="https://www.facebook.com/bekam2day/"><img src="https://img.icons8.com/fluency/96/facebook-new.png" width="30" height="30" alt="Facebook" /></a>&nbsp;&nbsp;
+  <a href="https://api.whatsapp.com/send/?phone=%2B01500101666&text&type=phone_number&app_absent=0"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="30" height="30" alt="WhatsApp" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Talagty ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/%D8%AB%D9%84%D8%A7%D8%AC%D8%AA%D9%89/id6497878720"><img src="assets/images/talagty.png" height="80" alt="Talagty logo" /></a>
+</p>
+
+<h3 align="center">Talagty</h3>
+
+<p align="center">
+  Cold-storage warehouse management app for tracking inventory, clients, expenses, and reports.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Da3em</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Warehouse_Management-374151?style=flat-square" alt="Warehouse Management" />
+  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
+</p>
+
+**The challenge:** Cold-storage operators needed a fast mobile tool to replace manual paper logs across wards, client stock, and billing.
+
+**What I did:** Built and shipped the bilingual mobile app with ward tracking, client ledgers, financial reports, and PDF exports.
+
+- 🏭 **Ward & cabinet tracking:** organize cold-storage wards, monitor capacity, and track stored quantities in real time.
+- 👥 **Client & stock ledgers:** manage customer profiles, product deposits, withdrawals, and remaining payment balances.
+- 📊 **Financials & PDF reports:** track operational expenses, view profit charts, and export shareable PDF statements.
+- 🌐 **Bilingual & themed UI:** full Arabic RTL and English support with light and dark modes.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.codingsite.fridge"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%AB%D9%84%D8%A7%D8%AC%D8%AA%D9%89/id6497878720"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Gado Store ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/gado-store/id1661092603"><img src="assets/images/gado-store.png" height="80" alt="Gado Store logo" /></a>
+</p>
+
+<h3 align="center">Gado Store</h3>
+
+<p align="center">
+  Bilingual Egyptian e-commerce app for hand tools and air conditioners, serving retail and trade.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Da3em</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/E--commerce-374151?style=flat-square" alt="E-commerce" />
+  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
+</p>
+
+**The challenge:** Supporting both retail shoppers and wholesale traders across two distinct product catalogs in one seamless Arabic/English app.
+
+**What I did:** Built the cross-platform mobile app with Clean Architecture, dual-store switching, social login, and end-to-end checkout.
+
+- 🏪 **Dual storefronts:** Switch seamlessly between Hand Tools and Air Conditioners with dedicated catalogs.
+- 💼 **Retail & trade accounts:** Tailored experience for everyday shoppers, wholesale traders, and guest checkout.
+- 🔍 **Smart product discovery:** Search, sort, and filter by price, rating, and brand with favorites.
+- 🛒 **Frictionless checkout:** Multi-step cart, Cash on Delivery or card payment, and live order tracking.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.gadoeg.app2"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/gado-store/id1661092603"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center">
+  <a href="https://gadoeg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+## Contact
+
+**Looking to build a reliable mobile product or improve an existing app?** Feel free to reach out.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmoudhamdyae"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://wa.me/+201094826679"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="40" height="40" alt="WhatsApp" /></a>&nbsp;&nbsp;
+  <a href="mailto:mahmoudhamdyae@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/mahmoudhamdyae"><img src="https://img.icons8.com/fluency/96/github.png" width="40" height="40" alt="GitHub" /></a>&nbsp;&nbsp;
+  <a href="https://drive.google.com/file/d/1UK6h9sh4s6BTKcJgtSD6U4feiirlXR1G/view?usp=sharing"><img src="https://img.icons8.com/fluency/96/resume.png" width="40" height="40" alt="Resume" /></a>
+</p>
+
+<p align="center">
+  <sub>WhatsApp: <a href="https://wa.me/+201094826679">+20 109 482 6679</a></sub><br />
+  <sub>Email: <a href="mailto:mahmoudhamdyae@gmail.com">mahmoudhamdyae@gmail.com</a></sub><br />
+  <sub>Resume: <a href="https://drive.google.com/file/d/1UK6h9sh4s6BTKcJgtSD6U4feiirlXR1G/view?usp=sharing">View CV</a></sub>
+</p>
