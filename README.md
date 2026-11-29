@@ -194,6 +194,40 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
+<!-- ──────────────── جناح السرعة ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/genah-al-sor3a/id6737757528"><img src="assets/images/genah-al-sor3a.png" width="96" height="96" alt="جناح السرعة app icon" /></a>
+</p>
+
+<h3 align="center">جناح السرعة</h3>
+
+<p align="center">
+  On-demand services marketplace connecting customers with verified providers across Saudi Arabia.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Da3em Apps</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Services_Marketplace-374151?style=flat-square" alt="Services Marketplace" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+**The challenge:** Connecting customers with service providers through seamless booking, secure payments, and live consultations in three languages.
+
+**What I did:** Built the cross-platform mobile app end-to-end with service discovery, wallet payments, subscriptions, and real-time communication.
+
+- 🛠️ **Service booking:** browse categories, compare providers, apply promo coupons, and track reservations.
+- 💬 **Live chat & calls:** instant messaging plus in-app voice and video consultations with providers.
+- 💳 **Wallet & packages:** pay with cards or wallet balance, subscribe to packages, and manage withdrawals.
+- 🌐 **Multilingual & alerts:** full Arabic, English, and Urdu support with real-time order notifications.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.da3em.nagm1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/genah-al-sor3a/id6737757528"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
 ## Contact
 
 **Looking to build a reliable mobile product or improve an existing app?** Feel free to reach out.
