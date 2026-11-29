@@ -228,6 +228,44 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
+<!-- ──────────────── Talaqa ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/eg/app/%D8%B7%D9%84%D8%A7%D9%82%D8%A9-talaqa/id6751884947"><img src="assets/images/talaqa.png" height="80" alt="Talaqa app icon" /></a>
+</p>
+
+<h3 align="center">Talaqa</h3>
+
+<p align="center">
+  Interactive e-learning platform connecting students and instructors through live classes and courses.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Technoraft Apps</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/EdTech-374151?style=flat-square" alt="EdTech" />
+  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
+</p>
+
+**The challenge:** Building a dual-role learning platform supporting live video sessions, real-time messaging, and timezone-aware scheduling.
+
+**What I did:** Delivered the cross-platform mobile app for students and instructors with live classrooms, chat, and payments.
+
+- 🎥 **Live video classes:** join interactive virtual classrooms with timezone-aware scheduling and session tracking.
+- 💬 **Real-time chat:** exchange text, files, and voice messages directly between students and instructors.
+- 📚 **Dual-role experience:** book courses as a student, or manage classes and earnings as an instructor.
+- 💳 **Payments & alerts:** checkout securely in-app, apply promo coupons, and receive instant session notifications.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.learn.talaqa"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/eg/app/%D8%B7%D9%84%D8%A7%D9%82%D8%A9-talaqa/id6751884947"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.talaaqah.com/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
 ## Contact
 
 **Looking to build a reliable mobile product or improve an existing app?** Feel free to reach out.
