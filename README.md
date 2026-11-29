@@ -24,7 +24,8 @@
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,swift,androidstudio,apple,firebase,supabase,graphql,git,figma,postman,vscode&perline=7" alt="Flutter, Dart, Kotlin, Java, Swift, Android Studio, Apple, Firebase, Supabase, GraphQL, Git, Figma, Postman, VS Code" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,swift,androidstudio" alt="Flutter, Dart, Kotlin, Java, Swift, Android Studio" />&nbsp;<img src="https://img.icons8.com/ios-filled/96/737373/mac-os.png" width="48" height="48" alt="Apple" /><br />
+  <img src="https://skillicons.dev/icons?i=firebase,supabase,graphql,git,figma,postman,vscode" alt="Firebase, Supabase, GraphQL, Git, Figma, Postman, VS Code" />
 </p>
 
 **Mobile:** Flutter · Dart · Kotlin · Java · Kotlin Multiplatform (KMP) · Swift · Android · iOS · Material Design · Human Interface Guidelines
