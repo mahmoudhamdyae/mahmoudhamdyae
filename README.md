@@ -1197,6 +1197,193 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
+<!-- ──────────────── 2Deal (توديل) ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/2deal-%D8%AA%D9%88%D8%AF%D9%8A%D9%84/id6756230446"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/24/59/54245903-51ec-d0e4-38e1-cdb0d3574ac5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg" width="96" height="96" alt="2Deal app icon" /></a>
+</p>
+
+<h3 align="center">2Deal (توديل)</h3>
+
+<p align="center">
+  AI-assisted Saudi marketplace for construction supplies, materials, and project services.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Vision</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ConTech-374151?style=flat-square" alt="ConTech" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+- 🏗️ **Supplies & services:** browse categorized construction materials, project services, and provider pricing.
+- 🎬 **Reels, stories & community:** explore video reels, stories, and community posts with comments and ad promotions.
+- 🛒 **Cart & coupons:** place orders with promo coupons, address management, and transaction tracking.
+- 💬 **Direct chat & alerts:** message suppliers in real time and track order updates and notifications.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=vision.todeal.sa"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/2deal-%D8%AA%D9%88%D8%AF%D9%8A%D9%84/id6756230446"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Best Touch (أفضل لمسة) ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/%D8%A7%D9%81%D8%B6%D9%84-%D9%84%D9%85%D8%B3%D9%87/id6502757840"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/aa/15/a3aa1569-2af9-1964-31c3-a00648786f66/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" width="96" height="96" alt="Best Touch app icon" /></a>
+</p>
+
+<h3 align="center">Best Touch (أفضل لمسة)</h3>
+
+<p align="center">
+  On-demand car wash and detailing booking app for Saudi drivers.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Vision</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Auto_Care-374151?style=flat-square" alt="Auto Care" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+- 🚗 **Car wash & detailing:** book mobile or workshop wash services and browse bundled care packages.
+- 🎁 **Loyalty & lucky wheel:** earn loyalty rewards and spin the in-app lucky wheel for discounts.
+- 💳 **Flexible payments:** pay securely online through multiple payment methods and manage reservations.
+- ⭐ **Order tracking & ratings:** track active wash orders, receive notifications, and rate completed services.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.visionco.best_touch"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%A7%D9%81%D8%B6%D9%84-%D9%84%D9%85%D8%B3%D9%87/id6502757840"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Artovia ──────────────── -->
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.visionco.hareef"><img src="assets/images/artovia.png" width="96" height="96" alt="Artovia app icon" /></a>
+</p>
+
+<h3 align="center">Artovia</h3>
+
+<p align="center">
+  Bilingual platform for discovering and booking hands-on workshops and courses.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Vision</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/EdTech-374151?style=flat-square" alt="EdTech" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+- 🎨 **Workshops & courses:** browse popular, new, and discounted courses and workshops with seat availability.
+- 🎟️ **Seat booking & coupons:** reserve seats, apply discount coupons, and confirm bookings easily.
+- 📱 **QR check-in & maps:** locate venues on the map and use QR codes for seamless attendance check-in.
+- ⭐ **Ratings & alerts:** track upcoming bookings, receive reminders, and rate completed workshops.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.visionco.hareef"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Distance Solution (حلول المسافات) ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/holool-almasafat-%D8%AD%D9%84%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%A7%D8%AA/id6747972176"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/df/ee/eedfee1e-84dd-6f27-853f-644c6f432c6f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" width="96" height="96" alt="Distance Solution app icon" /></a>
+</p>
+
+<h3 align="center">Distance Solution (حلول المسافات)</h3>
+
+<p align="center">
+  Dual-app freight and goods transport platform connecting senders with drivers via live quotes.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Vision</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Logistics-374151?style=flat-square" alt="Logistics" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+- 📦 **Custom transport requests:** specify vehicle type, load type, weight, and duration with map pickup/drop-off pins.
+- 💰 **Driver price offers:** receive and compare competitive price offers from nearby drivers in real time.
+- 🚛 **Dedicated driver app:** drivers browse requests, submit quotes, manage active deliveries, and track reviews.
+- 💳 **Wallet & live tracking:** track orders on the map, pay via in-app wallet, and receive instant status alerts.
+
+<p align="center">
+  <sub><b>Customer App</b></sub><br />
+  <a href="https://play.google.com/store/apps/details?id=com.visionco.distance_solution"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get Holool Almasafat on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/holool-almasafat-%D8%AD%D9%84%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%A7%D8%AA/id6747972176"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download Holool Almasafat on the App Store" /></a><br /><br />
+  <sub><b>Driver App</b></sub><br />
+  <a href="https://play.google.com/store/apps/details?id=com.visionco.shahndelivery"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get Driver App on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%B3%D8%A7%D8%A6%D9%82-%D8%AD%D9%84%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%A7%D8%AA/id6748017526"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download Driver App on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Water Tank (جمعية حجر) ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/water-tank-%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%AD%D8%AC%D8%B1/id6801988950"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/38/5a/d8385a7e-9f53-b373-eadd-59b4e2f3012b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" width="96" height="96" alt="Water Tank app icon" /></a>
+</p>
+
+<h3 align="center">Water Tank (جمعية حجر)</h3>
+
+<p align="center">
+  Dual-app smart water tank ordering and delivery platform with live order tracking.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Vision</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Logistics-374151?style=flat-square" alt="Logistics" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+- 💧 **Water tank ordering:** select tank types, manage saved delivery addresses, and place orders in seconds.
+- 📍 **Live order tracking:** follow delivery status from dispatch to arrival with instant notifications.
+- 🚚 **Dedicated driver app:** drivers receive assigned orders, view customer map locations, and update delivery statuses.
+- 🌐 **Bilingual & simple UX:** clean Arabic and English interface for both customers and drivers.
+
+<p align="center">
+  <sub><b>Customer App</b></sub><br />
+  <a href="https://play.google.com/store/apps/details?id=com.visionco.water_tank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get Water Tank on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/water-tank-%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%AD%D8%AC%D8%B1/id6801988950"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download Water Tank on the App Store" /></a><br /><br />
+  <sub><b>Driver App</b></sub><br />
+  <a href="https://play.google.com/store/apps/details?id=com.visionco.waterdelivery"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get Water Tank Delivery on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/water-tank-delivery/id6804203261"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download Water Tank Delivery on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── منسق حفلتي ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/%D9%85%D9%86%D8%B3%D9%82-%D8%AD%D9%81%D9%84%D8%AA%D9%8A/id6766181464"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/88/4e/2e884eb1-818d-8b15-76b9-92f4b0edefb9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg" width="96" height="96" alt="منسق حفلتي app icon" /></a>
+</p>
+
+<h3 align="center">منسق حفلتي</h3>
+
+<p align="center">
+  All-in-one wedding and event planning marketplace with custom digital invitations.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; Vision</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Events-374151?style=flat-square" alt="Events" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+- 💍 **Event vendors & services:** browse categorized providers for stages, photography, cakes, and event essentials.
+- 💌 **Digital invitation designer:** design custom e-invitations in-app and share them with guests in one tap.
+- 📍 **Map & cart checkout:** locate venues on the map, add services to cart, and manage bookings.
+- 🔔 **Profile & notifications:** track event orders, save preferences, and receive live booking updates.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.vision.wedding_planner"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D9%85%D9%86%D8%B3%D9%82-%D8%AD%D9%81%D9%84%D8%AA%D9%8A/id6766181464"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
 ## Contact
 
 **Looking to build a reliable mobile product or improve an existing app?** Feel free to reach out.
