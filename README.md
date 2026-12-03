@@ -1059,6 +1059,10 @@
 
 <!-- ──────────────── Mazaluh (مظلة التاجر) ──────────────── -->
 
+<p align="center">
+  <a href="https://apps.apple.com/us/app/%D9%85%D8%B8%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D8%B1/id6824851865"><img src="https://play-lh.googleusercontent.com/x3cxBhjhYcwOMpSm0BdgzITifA7k4Wlp-MW3b6PWbDCDbaPtZ1TyeOeWgI2CRI9NxcNTv6HcnBm1ZGKT3Y3BQw=s0-br30" width="96" height="96" alt="Mazaluh app icon" /></a>
+</p>
+
 <h3 align="center">Mazaluh (مظلة التاجر)</h3>
 
 <p align="center">
@@ -1080,9 +1084,22 @@
 - 💳 **Deferred invoices:** manage in-app wallets, deferred invoice tracking, returns, and QR-verified delivery confirmation.
 - 🚚 **Live delivery & chat:** chat with voice notes and track map-guided delegate deliveries in real time.
 
+<p align="center">
+  <sub><b>Merchant App</b></sub><br />
+  <a href="https://play.google.com/store/apps/details?id=com.masader.mazaluh"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get Mazaluh on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D9%85%D8%B8%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D8%B1/id6824851865"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download Mazaluh on the App Store" /></a><br /><br />
+  <sub><b>Delivery Agent App</b></sub><br />
+  <a href="https://play.google.com/store/apps/details?id=com.masader.mandob_mazaluh"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get Mandob Mazaluh on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D9%85%D9%86%D8%AF%D9%88%D8%A8-%D9%85%D8%B8%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%AC%D8%B1/id6824943836"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download Mandob Mazaluh on the App Store" /></a>
+</p>
+
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
 <!-- ──────────────── Gazayr (غزاير - بيع الإبل) ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/%D8%BA%D8%B2%D8%A7%D9%8A%D8%B2/id6819691542"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/fa/bf/97fabf40-c704-20ba-4d27-9e9c4ac82134/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" width="96" height="96" alt="Gazayr app icon" /></a>
+</p>
 
 <h3 align="center">Gazayr (غزاير - بيع الإبل)</h3>
 
@@ -1104,6 +1121,45 @@
 - 🔨 **Live auctions:** participate in live camel auctions with real-time bidding updates, countdown timers, and deposits.
 - 🔒 **Gated negotiations:** unlock private buyer-seller chat via commission deposits and confirm deals with mutual ratings.
 - 💳 **Ads & wallet:** manage personal ads, auction participations, favorites, and an integrated wallet for payouts.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.almasader.gazayes.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%BA%D8%B2%D8%A7%D9%8A%D8%B2/id6819691542"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── حلويات المهاوي ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%87%D8%A7%D9%88%D9%89/id6830715268"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/c3/ac/a3c3ac82-8b68-e92e-008e-8182c6f4171e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg" width="96" height="96" alt="حلويات المهاوي app icon" /></a>
+</p>
+
+<h3 align="center">حلويات المهاوي</h3>
+
+<p align="center">
+  Bilingual sweets and bakery ordering platform with custom cake design and branch management.<br />
+  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; AlMasader Apps</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/E--commerce-374151?style=flat-square" alt="E-commerce" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+- 🍰 **Branch & custom orders:** browse sweets and baked goods by branch, order by piece or weight, and schedule pickup or delivery.
+- 🎂 **Visual cake builder:** design custom cakes interactively and save favorite products and addresses.
+- 💳 **Wallet & loyalty:** pay online or via in-app wallet, redeem coupons, and earn loyalty points.
+- 📦 **Branch order management:** dedicated branch app for managing incoming orders and live status updates.
+
+<p align="center">
+  <sub><b>Customer App</b></sub><br />
+  <a href="https://play.google.com/store/apps/details?id=com.masader.halaweyat"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get حلويات المهاوي on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%87%D8%A7%D9%88%D9%89/id6830715268"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download حلويات المهاوي on the App Store" /></a><br /><br />
+  <sub><b>Branch Orders App</b></sub><br />
+  <a href="https://play.google.com/store/apps/details?id=com.almasader.mahawi.branch"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get حلويات المهاوي - إدارة الطلبات on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%87%D8%A7%D9%88%D9%8A-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B7%D9%84%D8%A8%D8%A7%D8%AA/id6830684979"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download حلويات المهاوي - إدارة الطلبات on the App Store" /></a>
+</p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
