@@ -412,13 +412,13 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Asas Al Murabba (أساس المربع) ──────────────── -->
+<!-- ──────────────── Omex ──────────────── -->
 
 <p align="center">
   <a href="https://apps.apple.com/us/app/%D8%A3%D8%B3%D8%A7%D8%B3-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9/id6759331114"><img src="https://play-lh.googleusercontent.com/pM-pHuUr9-JLWjwm2sGQlGAVrljKQeqCcya8jvgoR_94a6cbxaEk5WniXZ0NcLFuOKQzhAS8Ls2ykcKR23XU=s0-br30" width="96" height="96" alt="Asas Al Murabba app icon" /></a>
 </p>
 
-<h3 align="center">Asas Al Murabba (أساس المربع)</h3>
+<h3 align="center">Omex</h3>
 
 <p align="center">
   Unified engineering project and contractor management platform connecting clients and site teams.<br />
@@ -480,13 +480,13 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Al Osar Al Montijah (الأسر المنتجة) ──────────────── -->
+<!-- ──────────────── الأسر المنتجة ──────────────── -->
 
 <p align="center">
   <a href="https://apps.apple.com/us/app/%D8%A3%D8%B3%D8%B1-%D9%85%D9%86%D8%AA%D8%AC%D8%A9/id6758990572"><img src="https://play-lh.googleusercontent.com/Egmw6OJuZvWJfWtoKvOqbl6AVjxQSFWwglNaxHx9EhyfkLMkk8k8tSnfstlQalTfpibg4ppLizDd9FEyzRX3Kg=s0-br30" width="96" height="96" alt="Al Osar Al Montijah app icon" /></a>
 </p>
 
-<h3 align="center">Al Osar Al Montijah (الأسر المنتجة)</h3>
+<h3 align="center">الأسر المنتجة</h3>
 
 <p align="center">
   Home-cooked food marketplace connecting customers with local productive families.<br />
@@ -514,13 +514,13 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Lokali (لوكالي) ──────────────── -->
+<!-- ──────────────── Lokali ──────────────── -->
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.masader.locally"><img src="https://play-lh.googleusercontent.com/7HgBuElLFsNpzwtGv7AKiOyxRlW1hjO6bVwXaVhYdeuWueOteYzxgjO7UVp-diDmzLIOUDG2gRZ43ZHZh44QZQ=w480-h960" width="96" height="96" alt="Lokali app icon" /></a>
 </p>
 
-<h3 align="center">Lokali (لوكالي)</h3>
+<h3 align="center">Lokali</h3>
 
 <p align="center">
   Bilingual Saudi local discovery app with interactive maps, AI trip planning, and community feeds.<br />
@@ -572,13 +572,13 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Souq Al Nas (سوق الناس) ──────────────── -->
+<!-- ──────────────── سوق الناس ──────────────── -->
 
 <p align="center">
   <a href="https://apps.apple.com/us/app/%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B3-%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA/id6740484265"><img src="https://play-lh.googleusercontent.com/OG_ORRoosBURmQwoBiN21AH4pA3mAX0ThmxLhviMQJ1j1yIm6sxLZnottIoD3Ao0w3Q6-CvmX11soI8h_eH4=w240-h480" width="96" height="96" alt="Souq Al Nas app icon" /></a>
 </p>
 
-<h3 align="center">Souq Al Nas (سوق الناس)</h3>
+<h3 align="center">سوق الناس</h3>
 
 <p align="center">
   Bilingual real estate and automotive classifieds marketplace for buying, selling, and renting.<br />
@@ -607,13 +607,13 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Amr (أمر) ──────────────── -->
+<!-- ──────────────── أمر ──────────────── -->
 
 <p align="center">
   <a href="https://apps.apple.com/us/app/amr-%D8%A3%D9%85%D8%B1/id6739536812"><img src="https://play-lh.googleusercontent.com/7jOdPWMXqInnbaqCkYqF-bJIZiciTaeJVT408zQ27-OQO0bqmtfFEzQY8d8ADawYJSatV6asecr1GvD9lTw6QZQ=s0-br30" width="96" height="96" alt="Amr (أمر) app icon" /></a>
 </p>
 
-<h3 align="center">Amr (أمر)</h3>
+<h3 align="center">أمر</h3>
 
 <p align="center">
   Integrated services marketplace with custom requests, offers, and interactive chat.<br />
@@ -641,9 +641,9 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Rabi3 (رابع) ──────────────── -->
+<!-- ──────────────── رابع ──────────────── -->
 
-<h3 align="center">Rabi3 (رابع)</h3>
+<h3 align="center">رابع</h3>
 
 <p align="center">
   Connect Saudi Baloot players with fourths, referees, coaches, teams, and arenas.<br />
@@ -827,13 +827,13 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Dakka Al-Amal (دقة العمل) ──────────────── -->
+<!-- ──────────────── دقة العمل ──────────────── -->
 
 <p align="center">
   <a href="https://apps.apple.com/us/app/%D8%AF%D9%82%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84/id6790815542"><img src="https://play-lh.googleusercontent.com/k0yfgQTPFES5lsndZE1ts2jGOwB4hBU_u8UKk_HbbxYo3_VXTFcu8CKfL7h3zISDZp5w2K8LW_K00Z4N0YY7pg=w480-h960" width="96" height="96" alt="Dakka Al-Amal app icon" /></a>
 </p>
 
-<h3 align="center">Dakka Al-Amal (دقة العمل)</h3>
+<h3 align="center">دقة العمل</h3>
 
 <p align="center">
   Bilingual platform for submitting, tracking, and paying governmental and private service requests.<br />
@@ -963,13 +963,13 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Bsat (بساط) ──────────────── -->
+<!-- ──────────────── بساط ──────────────── -->
 
 <p align="center">
   <a href="https://apps.apple.com/us/app/bsat-carpets-flooring/id6812746969"><img src="https://play-lh.googleusercontent.com/vnW-SGdbljC3oO8n10o6vxmQcOcwtUj59K8xoEbKdSY_LKVpbqRcK-MiedgcbMXA7UxnGu9wZyfBsaIX8-3zFpo=s0-br30" width="96" height="96" alt="Bsat app icon" /></a>
 </p>
 
-<h3 align="center">Bsat (بساط)</h3>
+<h3 align="center">بساط</h3>
 
 <p align="center">
   AR-powered carpets and flooring marketplace with field inspections and installation.<br />
@@ -993,40 +993,6 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.masader.bsat"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
   <a href="https://apps.apple.com/us/app/bsat-carpets-flooring/id6812746969"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
-</p>
-
-<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
-
-<!-- ──────────────── Productive Families 2 (أسر 2) ──────────────── -->
-
-<p align="center">
-  <a href="https://apps.apple.com/us/app/%D8%A3%D8%B3%D8%B1-%D9%85%D9%86%D8%AA%D8%AC%D8%A9/id6783362155"><img src="https://play-lh.googleusercontent.com/z2GyLu42G6-UqHGTZ3XXjpbulOQBWUahzCLPk-h4DZkbOwaRaAPtcr_wpwPUwAfuRcj0I_M3r4P5tQVWbAPfgQ=w480-h960" width="96" height="96" alt="Productive Families 2 app icon" /></a>
-</p>
-
-<h3 align="center">Productive Families 2 (أسر 2)</h3>
-
-<p align="center">
-  Bilingual marketplace connecting Saudi customers with local productive families for homemade meals.<br />
-  <sub><b>Flutter Developer</b> &nbsp;·&nbsp; AlMasader Apps</sub>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Food_Marketplace-374151?style=flat-square" alt="Food Marketplace" />
-  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
-</p>
-
-**The challenge:** Supporting standard cart orders, custom negotiated requests, charity meals, and dual-role wallets within one unified marketplace experience.
-
-**What I did:** Built the bilingual Saudi marketplace app handling customer ordering, custom offer negotiations, real-time chat, and provider payouts.
-
-- 🍲 **Dual-role marketplace:** order homemade meals as a customer or manage menus and pricing as a family provider.
-- 🤝 **Custom negotiations:** submit special-order requests with provider price offers, multi-round negotiation, and offer sorting.
-- 💳 **Wallet & payouts:** manage an e-wallet, bank withdrawal requests, commission tracking, and flexible checkout.
-- 💬 **Chat & charity flows:** message providers in real time with map delivery selection and charity or free-meal orders.
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.almasader.productivefamilies2"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/%D8%A3%D8%B3%D8%B1-%D9%85%D9%86%D8%AA%D8%AC%D8%A9/id6783362155"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -1060,7 +1026,7 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.masader.eatamed"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/estand/id6811580346"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://apps.apple.com/us/app/%D8%A7%D8%B3%D8%AA%D9%86%D8%AF/id6471635089"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -1087,10 +1053,6 @@
 - 📅 **Treatment packages:** book treatment packages with coupon discounts, digital receipts, and appointment rescheduling.
 - 💬 **Coordinator chat:** chat directly in real time with medical coordinators and receive instant booking alerts.
 - 🩺 **Clinic portal:** empower hospitals and clinics to manage doctors, treatment packages, bookings, and wallets.
-
-<p align="center">
-  <a href="https://apps.apple.com/us/app/%D8%B7%D8%A8%D9%86%D8%A7-%D8%B1%D8%AD%D9%84%D8%AA%D9%83-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC%D9%8A%D8%A9/id6802054130"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/%D8%B7%D8%A8%D9%86%D8%A7-%D9%85%D8%B2%D9%88%D8%AF-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9/id6802054776"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store (Provider)" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
