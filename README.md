@@ -55,13 +55,18 @@
 <h3 align="center">Smart Student</h3>
 
 <p align="center">
-  Bilingual EdTech platform for students, teachers and parents in Kuwait
+  Bilingual EdTech platform for students, teachers and parents in Kuwait<br />
+  <sub><b>Flutter &amp; Backend Developer</b></sub>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/EdTech-374151?style=flat-square" alt="EdTech" />
   <img src="https://img.shields.io/badge/Kuwait-374151?style=flat-square" alt="Kuwait" />
 </p>
+
+**The challenge:** Unifying live video classes, structured courses, question banks, and commerce for students, teachers, and parents in one bilingual app.
+
+**What I did:** Built the cross-platform mobile app and contributed to backend APIs and services.
 
 - 🎥 **Live classes:** interactive video classrooms, teacher schedules and lesson booking.
 - 📚 **Courses and materials:** video lessons, PDFs, voice comments and reviews by grade.
