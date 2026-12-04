@@ -16,6 +16,7 @@
   <a href="https://wa.me/+201094826679"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="40" height="40" alt="WhatsApp" /></a>&nbsp;&nbsp;
   <a href="mailto:mahmoudhamdyae@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;
   <a href="https://github.com/mahmoudhamdyae"><img src="https://img.icons8.com/fluency/96/github.png" width="40" height="40" alt="GitHub" /></a>&nbsp;&nbsp;
+  <a href="https://mahmoudhamdy.vercel.app/"><img src="https://img.icons8.com/fluency/96/domain.png" width="40" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;
   <a href="https://drive.google.com/file/d/1UK6h9sh4s6BTKcJgtSD6U4feiirlXR1G/view?usp=sharing"><img src="https://img.icons8.com/fluency/96/resume.png" width="40" height="40" alt="Resume" /></a>
 </p>
 
@@ -1398,10 +1399,12 @@
   <a href="https://wa.me/+201094826679"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="40" height="40" alt="WhatsApp" /></a>&nbsp;&nbsp;
   <a href="mailto:mahmoudhamdyae@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;
   <a href="https://github.com/mahmoudhamdyae"><img src="https://img.icons8.com/fluency/96/github.png" width="40" height="40" alt="GitHub" /></a>&nbsp;&nbsp;
+  <a href="https://mahmoudhamdy.vercel.app/"><img src="https://img.icons8.com/fluency/96/domain.png" width="40" height="40" alt="Portfolio" /></a>&nbsp;&nbsp;
   <a href="https://drive.google.com/file/d/1UK6h9sh4s6BTKcJgtSD6U4feiirlXR1G/view?usp=sharing"><img src="https://img.icons8.com/fluency/96/resume.png" width="40" height="40" alt="Resume" /></a>
 </p>
 
 <p align="center">
+  <sub>Portfolio: <a href="https://mahmoudhamdy.vercel.app/">mahmoudhamdy.vercel.app</a></sub><br />
   <sub>WhatsApp: <a href="https://wa.me/+201094826679">+20 109 482 6679</a></sub><br />
   <sub>Email: <a href="mailto:mahmoudhamdyae@gmail.com">mahmoudhamdyae@gmail.com</a></sub><br />
   <sub>Resume: <a href="https://drive.google.com/file/d/1UK6h9sh4s6BTKcJgtSD6U4feiirlXR1G/view?usp=sharing">View CV</a></sub>
